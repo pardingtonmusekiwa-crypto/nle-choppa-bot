@@ -1,12 +1,12 @@
 {
   "name": "nle-choppa-bot",
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "description": "NLE CHOPPA BOT - Fan-inspired WhatsApp Bot Command Centre Demo. Not connected to WhatsApp.",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
-  "dependencies": {
-    "@whiskeysockets/baileys": "latest",
-    "pino": "latest"
-  }
+  "keywords": ["whatsapp", "bot", "demo", "nle-choppa"],
+  "author": "Pardington",
+  "license": "MIT"
 }
